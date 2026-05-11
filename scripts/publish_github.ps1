@@ -37,8 +37,17 @@ if ($existingRemote -notcontains "origin") {
     git remote set-url origin $remoteUrl
 }
 
-gh repo view $repoFullName *> $null
-if ($LASTEXITCODE -ne 0) {
+$repoExists = $true
+try {
+    gh repo view $repoFullName --json name *> $null
+    if ($LASTEXITCODE -ne 0) {
+        $repoExists = $false
+    }
+} catch {
+    $repoExists = $false
+}
+
+if (-not $repoExists) {
     gh repo create $repoFullName --source . --remote origin $visibilityFlag
 }
 
