@@ -31,3 +31,9 @@ The app works as a local soundboard and can output to Voicemeeter. Discord routi
 - Add an in-app routing checklist.
 - Research Windows virtual microphone driver options.
 
+### GitHub Publishing
+
+- Local Git repository is initialized.
+- Initial commit exists on `main`.
+- `origin` is set to `https://github.com/gangbin0616/keyboard-sound-player.git`.
+- Added `scripts/publish_github.ps1` to create/push the GitHub repo when GitHub CLI is available.

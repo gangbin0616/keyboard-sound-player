@@ -16,6 +16,20 @@ python key_sound_ui.py
 pip install -r requirements.txt
 ```
 
+## GitHub에 올리기
+
+GitHub CLI가 설치되어 있고 로그인되어 있으면 아래 명령으로 저장소 생성과 push를 한 번에 할 수 있습니다.
+
+```powershell
+.\scripts\publish_github.ps1
+```
+
+기본 저장소:
+
+```text
+gangbin0616/keyboard-sound-player
+```
+
 ## MP3 구간 선택
 
 1. 원하는 키 줄에서 `Edit`를 누릅니다.
